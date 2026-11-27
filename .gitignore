@@ -1,0 +1,7 @@
+build/
+*.elf
+*.nds
+*.map
+nitro/soundbank.bin
+audio_backup/
+*.bak

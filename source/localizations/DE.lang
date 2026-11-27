@@ -1,0 +1,156 @@
+language-name=Deutsch
+
+# General menuing
+
+single-player=Einzelspieler
+settings=Einstellungen
+credits=Abspann
+survival=Überleben
+creative=Kreativ
+audio=Töne
+controls=Steuerung
+game-options=Optionen
+music-volume=Musik
+sound-volume=Geräusch
+main-menu=Hauptmenü
+language=Sprachen
+
+
+# Button names
+
+back=Zurück
+load=Laden
+save=Speichern
+quit=Beenden
+edit=Bearbeiten
+view=Ansehen
+respawn=Respawn
+pages=Seiten
+
+# Death messages
+
+you-died=Du bist gestorben.
+
+# Block pages
+
+block-page-0=Wolle
+block-page-1=Blöcke
+block-page-2=Crafting
+block-page-3=Pflanzen
+block-page-4=Erze
+block-page-5=Werkzeuge
+
+# Block names
+
+block--1=
+block-0=
+block-1=Stein
+block-2=Erde
+block-3=Gras
+block-4=Fackel
+block-5=Jack-O'-Lantern
+block-6=Glowstone
+block-7=Holz
+block-8=Holz
+block-9=Holz
+block-10=Holz
+block-11=Blätter
+block-12=Blätter
+block-13=Blätter
+block-14=Glas
+block-15=Kaktus
+block-16=Sand
+block-17=Bedrock
+block-18=Schnee
+block-19=Gras
+block-20=Steinkohle
+block-21=Eisenerz
+block-22=Golderz
+block-23=Diamanterz
+block-24=Redstone ore
+block-25=TNT
+block-26=Sandstone
+block-27=Rote Blume
+block-28=Gelbe Blume
+block-29=Eisen
+block-30=Gold
+block-31=Diamant
+block-32=Schwarze Wolle
+block-33=Rote Wolle
+block-34=Grüne Wolle
+block-35=Braune Wolle
+block-36=Blaue Wolle
+block-37=Violette Wolle
+block-38=Türkise Wolle
+block-39=Graue Wolle
+block-40=Weiße Wolle
+block-41=Dunkelgraue Wolle
+block-42=Rosa Wolle
+block-43=Helgrüne Wolle
+block-44=Gelbe Wolle
+block-45=Helblaue Wolle
+block-46=Magenta Wolle
+block-47=Orange Wolle
+block-48=Leiter
+block-49=Holz
+block-50=Gras
+block-51=Gras
+block-52=Busch
+block-53=Rohes Schweinefleisch
+block-54=Rohes Rindfleisch
+block-55=Leder
+block-56=Holzspitzhacke
+block-57=Steinspitzhacke
+block-58=Eisenspitzhacke
+block-59=Goldspitzhacke
+block-60=Diamantspitzhacke
+block-61=Kohle
+block-62=Eisen
+block-63=Gold
+block-64=Diamant
+block-65=Stock
+block-66=Fleisch
+block-67=Gekochtes Rindfleisch
+block-68=Gekochtes Schweinefleisch
+block-69=Rohes Hähnchen
+block-70=Gekochtes Hähnchen
+block-71=Pflasterstein
+block-72=Ofen
+block-73=Ofen
+block-74=Werkbank
+block-75=Truhe
+block-76=Diamantschaufel
+block-77=Holzschaufel
+block-78=Steinschaufel
+block-79=Eisenschaufel
+block-80=Goldschaufel
+block-81=Diamantaxt
+block-82=Holzaxt
+block-83=Steinaxt
+block-84=Eisenaxt
+block-85=Goldaxt
+block-86=Diamantschwert
+block-87=Holzschwert
+block-88=Steinschwert
+block-89=Eisenschwert
+block-90=Goldschwert
+block-91=Kies
+block-92=Brauner Pilz
+block-93=Roter Pilz
+block-94=Pilz
+block-95=Pilz
+block-96=Kürbis
+block-97=Samen
+block-98=Samen
+block-99=Mycelium
+block-100=Setzling
+block-101=Setzling
+block-102=Setzling
+block-103=Tür
+block-104=Tür
+block-105=Tür
+block-106=Tür
+block-107=Tür
+block-108=Wasser
+block-109=Eimer des Wassers
+block-110=Eimer
